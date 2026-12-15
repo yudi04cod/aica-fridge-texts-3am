@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
-[![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/yudi04cod/aica-fridge-3am/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
-[![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/yudi04cod/aica-fridge-3am/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/yudi04cod/aica-fridge-texts-3am/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/yudi04cod/aica-fridge-texts-3am/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
 # Aica Fridge 3AM
 
